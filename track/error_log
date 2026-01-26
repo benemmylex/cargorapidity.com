@@ -1,0 +1,25 @@
+[12-Sep-2025 17:01:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/qfsecure/public_html/ship.qfsecured.com/db.php:7
+Stack trace:
+#0 /home/qfsecure/public_html/ship.qfsecured.com/track/tracking.php(5): include()
+#1 {main}
+  thrown in /home/qfsecure/public_html/ship.qfsecured.com/db.php on line 7
+[12-Sep-2025 17:48:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/qfsecure/public_html/ship.qfsecured.com/db.php:7
+Stack trace:
+#0 /home/qfsecure/public_html/ship.qfsecured.com/track/tracking.php(5): include()
+#1 {main}
+  thrown in /home/qfsecure/public_html/ship.qfsecured.com/db.php on line 7
+[12-Sep-2025 17:48:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/qfsecure/public_html/ship.qfsecured.com/db.php:7
+Stack trace:
+#0 /home/qfsecure/public_html/ship.qfsecured.com/track/tracking.php(5): include()
+#1 {main}
+  thrown in /home/qfsecure/public_html/ship.qfsecured.com/db.php on line 7
+[12-Sep-2025 17:52:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/qfsecure/public_html/ship.qfsecured.com/db.php:7
+Stack trace:
+#0 /home/qfsecure/public_html/ship.qfsecured.com/track/tracking.php(5): include()
+#1 {main}
+  thrown in /home/qfsecure/public_html/ship.qfsecured.com/db.php on line 7
+[12-Sep-2025 17:52:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/qfsecure/public_html/ship.qfsecured.com/db.php:7
+Stack trace:
+#0 /home/qfsecure/public_html/ship.qfsecured.com/track/tracking.php(5): include()
+#1 {main}
+  thrown in /home/qfsecure/public_html/ship.qfsecured.com/db.php on line 7
