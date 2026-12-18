@@ -23,3 +23,15 @@ Stack trace:
 #0 /home/qfsecure/public_html/ship.qfsecured.com/track/tracking.php(5): include()
 #1 {main}
   thrown in /home/qfsecure/public_html/ship.qfsecured.com/db.php on line 7
+[30-Mar-2026 11:27:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: MySQL server has gone away in /home/rapiditi/repositories/cargo.rapiditys.com/track/tracking.php:24
+Stack trace:
+#0 /home/rapiditi/repositories/cargo.rapiditys.com/track/tracking.php(24): mysqli_query(Object(mysqli), 'SELECT * FROM t...')
+#1 {main}
+  thrown in /home/rapiditi/repositories/cargo.rapiditys.com/track/tracking.php on line 24
+[07-Apr-2026 09:32:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/rapiditi/repositories/cargo.rapiditys.com/db.php:7
+Stack trace:
+#0 /home/rapiditi/repositories/cargo.rapiditys.com/db.php(7): mysqli_connect('localhost', 'rapiditi_cargo_...', Object(SensitiveParameterValue), 'rapiditi_cargo....')
+#1 /home/rapiditi/repositories/cargo.rapiditys.com/functions.php(2): include('/home/rapiditi/...')
+#2 /home/rapiditi/repositories/cargo.rapiditys.com/track/tracking.php(6): include('/home/rapiditi/...')
+#3 {main}
+  thrown in /home/rapiditi/repositories/cargo.rapiditys.com/db.php on line 7
